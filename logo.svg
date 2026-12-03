@@ -1,0 +1,43 @@
+<svg width="500" height="500" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+  <rect width="500" height="500" fill="#3b2923"/>
+
+  <circle
+    cx="250"
+    cy="250"
+    r="185"
+    fill="none"
+    stroke="#b99862"
+    stroke-width="4"
+  />
+
+  <text
+    x="250"
+    y="285"
+    text-anchor="middle"
+    font-family="Georgia, serif"
+    font-size="150"
+    font-style="italic"
+    fill="#f7f2eb"
+  >
+    N
+  </text>
+
+  <text
+    x="250"
+    y="345"
+    text-anchor="middle"
+    font-family="Arial, sans-serif"
+    font-size="28"
+    letter-spacing="9"
+    fill="#d6bd91"
+  >
+    BEAUTY
+  </text>
+
+  <path
+    d="M175 370 C215 390 285 390 325 370"
+    fill="none"
+    stroke="#b99862"
+    stroke-width="3"
+  />
+</svg>
